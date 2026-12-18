@@ -1,13 +1,45 @@
-P100 SALES CHANNEL — QA REPORT
-HTML pages: 42
-Product detail pages generated from current catalogue: 30
-Unique Payhip product links retained: 35
-Generated product covers: 31
-Generated book covers: 4
-Broken local references: 4
-
-ERRORS:
-- library.html: missing src assets/img_008_60529d8f7388edc6.webp
-- library.html: missing src assets/img_007_f2f84d8479bf0fe2.webp
-- library.html: missing src assets/img_010_aaf6202a5a1ceeb1.webp
-- library.html: missing src assets/img_009_7775b9acb3cec550.webp
+Official canonical pages
+/
+/about.html
+/library.html
+/shop.html
+/start-here.html
+/executive-review.html
+/licensing.html
+/why-tco-stops-too-early.html
+/what-risk-registers-cannot-see.html
+/supplier-performance-is-not-supplier-integrity.html
+/an-audit-trail-is-not-an-evidence-chain.html
+/what-pressure-changed-the-decision.html
+/who-owned-the-decision.html
+/decision-blind-spot-starter-bundle.html
+/complete-shift-series-bundle.html
+/executive-governance-shift-bundle.html
+/procurement-supply-chain-shift-bundle.html
+/operational-technology-shift-bundle.html
+/procurement-exposure-starter-bundle.html
+/the-executive-decision-defensibility-audit.html
+/the-public-decision-record-pack.html
+/the-72-hour-decision-readiness-test.html
+/the-boardroom-consequence-brief.html
+/the-contract-exposure-note.html
+/the-procurement-decision-failure-test.html
+/supplier-failure-before-impact.html
+/supplier-exposure-quickscreen.html
+/the-hidden-cost-of-the-cheapest-supplier.html
+/supplier-delays-are-decision-delays.html
+/the-emergency-buying-risk-brief.html
+/decision-integrity-exposure-brief-when-one-update-stops-the-world.html
+/the-hormuz-decision-test.html
+/when-hormuz-moves-every-contract-moves.html
+/the-institutional-licensing-shift.html
+/the-technology-transformation-shift.html
+/the-regulated-environments-shift.html
+/the-board-governance-shift.html
+/the-risk-management-shift.html
+/the-executive-decision-making-shift.html
+/the-operational-resilience-shift.html
+/the-contract-governance-shift.html
+/the-supplier-risk-shift.html
+/the-supply-chain-shift.html
+/the-procurement-shift.html
